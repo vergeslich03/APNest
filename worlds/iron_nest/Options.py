@@ -52,17 +52,9 @@ class TrapPercentage(Range):
     range_end = 100
     default = 20
 
-class Filler(DefaultOnToggle):
-    """
-    Include filler in the item pool.
-    With medals off exactly one filler item is added; with medals on filler takes every
-    leftover location that Trap Percentage does not claim.
-    """
-    display_name = "Filler"
-
 class DeathLink(Toggle):
     """
-    Enables Death-Link.
+    Toggles Death-Link.
     """
     display_name = "Death-Link"
 
@@ -74,5 +66,4 @@ class INOptions(PerGameCommonOptions):
     include_utility: IncludeUtility
     traps: Traps
     trap_percentage: TrapPercentage
-    filler: Filler
     death_link: DeathLink

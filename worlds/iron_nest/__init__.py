@@ -73,9 +73,6 @@ class INWorld(World):
             if self.options.traps and free > 0:
                 pool.append(self.create_trap())
                 free -= 1
-            if self.options.filler and free > 0:
-                pool.append(self.create_filler())
-                free -= 1
             pool += [
                 self.create_item(name)
                 for name in self.random.sample(optional, min(free, len(optional)))
