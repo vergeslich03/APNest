@@ -31,7 +31,7 @@ class MedalTier(Choice):
     default = 0
 
 class IncludeUtility(DefaultOnToggle):
-    """Include the Spotter and Location Report cards in the item pool"""
+    """Include the Spotter card in the item pool"""
     display_name = "Include Utility Items"
 
 class Traps(Toggle):

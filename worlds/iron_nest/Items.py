@@ -18,32 +18,32 @@ progression_items = {
     "Punchcard - Powder Charges": 9140006,
     "Punchcard - Scout Plane": 9140007,
     "Punchcard - Emergency Move": 9140008,
+    "Punchcard - Location Report": 9140009,
 }
 
 utility_items = {
     "Punchcard - Spotter": 9141001,
-    "Requisition - Spotter": 9141002,
-    "Punchcard - Location Report": 9141003,
-    "Requisition - Location Report": 9141004,
-    "Punchcard - STAR Shell": 9141006,
-    "Punchcard - INCN Shell": 9141007,
-    "Punchcard - HCHE Shell": 9141008,
-    "Punchcard - DRIL Shell": 9141009,
-    "Punchcard - LE Shell": 9141010,
-    "Punchcard - PHGN Shell": 9141011,
-    "Punchcard - WP Shell": 9141012,
-    "Punchcard - PCLM Shell": 9141013,
-    "Punchcard - APHE Shell": 9141014,
-    "Punchcard - FLCH Shell": 9141015,
-    "Punchcard - PRPG Shell": 9141016,
-    "Punchcard - THRM Shell": 9141017,
-    "Punchcard - CYAN Shell": 9141018,
-    "Punchcard - EQKE Shell": 9141019,
+    "Punchcard - STAR Shell": 9141002,
+    "Punchcard - INCN Shell": 9141003,
+    "Punchcard - HCHE Shell": 9141004,
+    "Punchcard - DRIL Shell": 9141005,
+    "Punchcard - LE Shell": 9141006,
+    "Punchcard - PHGN Shell": 9141007,
+    "Punchcard - WP Shell": 9141008,
+    "Punchcard - PCLM Shell": 9141009,
+    "Punchcard - APHE Shell": 9141010,
+    "Punchcard - FLCH Shell": 9141011,
+    "Punchcard - PRPG Shell": 9141012,
+    "Punchcard - THRM Shell": 9141013,
+    "Punchcard - CYAN Shell": 9141014,
+    "Punchcard - EQKE Shell": 9141015,
 }
 
 filler_items = {
     "Requisition - Powder Charges": 9142001,
     "Requisition - Requisition Points": 9142002,
+    "Requisition - Spotter": 9142003,
+    "Requisition - Location Report": 9142004,
 }
 
 trap_items = {
@@ -55,9 +55,6 @@ trap_items = {
 
 support_items = {
     "Punchcard - Spotter",
-    "Requisition - Spotter",
-    "Punchcard - Location Report",
-    "Requisition - Location Report",
 }
 
 demoted_cards = set(utility_items) - support_items

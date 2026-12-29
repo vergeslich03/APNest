@@ -64,7 +64,7 @@ def set_connection_rules(world: MultiWorld, options, player: int):
     mission_12_region.connect(
         connecting_region=mission_13_region,
         rule=lambda state: state.has_all(
-            ["Punchcard - Emergency Move", "Punchcard - Scout Plane"],
+            ["Punchcard - Emergency Move", "Punchcard - Scout Plane", "Punchcard - Location Report"],
             player,
         ),
     )
