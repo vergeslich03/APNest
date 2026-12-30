@@ -1,8 +1,10 @@
 from BaseClasses import Location
 
-class INLocation(Location):
-    game: str = "IRON NEST: Heavy Turret Simulator"
+from .constants import GAME_NAME
 
+
+class INLocation(Location):
+    game: str = GAME_NAME
 # ID specs
 # 914XYYY
 # 914 --> Game
