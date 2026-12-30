@@ -36,9 +36,9 @@ class ProgressionMedalGate(Choice):
     """
     Maximum Tier behind which Progression items can be placed.
     Needs 'Include Medals' to be on to take effect.
-    When set to 'Bronze', progression items will only be put on bronze medal locations.
-    When set to 'Silver', progression items may be put on silver and bronze medal locations.
-    When set to 'Gold', progression items may be put on all medal locations.
+    When set to 'Bronze', progression items will only be put on bronze medal locations. Always Achievable, easy.
+    When set to 'Silver', progression items may be put on silver and bronze medal locations. a bit harder.
+    When set to 'Gold', progression items may be put on all medal locations. Very hard.
     """
     display_name = "Progression Item Medal Gate"
     option_bronze = 0
