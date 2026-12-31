@@ -1,9 +1,13 @@
+from typing import TYPE_CHECKING
+
 from test.bases import WorldTestBase
 
 from ..constants import GAME_NAME
-from ..items import get_punchcard_item_names
+from ..items import get_punchcard_item_names, progression_items
 from ..world import INWorld
 
+if TYPE_CHECKING:
+    from BaseClasses import Location
 
 class INTestBase(WorldTestBase):
     game = GAME_NAME
@@ -81,3 +85,13 @@ class INTestBase(WorldTestBase):
     def test_no_punchcard_dupes(self) -> None:
         cards = self.get_items_by_name(get_punchcard_item_names())
         self.assertEqual(len(cards), len(set(cards)))
+
+    def check_progression_placement(self, blocked_tiers: tuple[str, ...]) -> None:
+        locations: list[Location] = self.multiworld.get_locations(self.player)
+
+        for location in locations:
+            should_allow = not location.name.endswith(blocked_tiers)
+            for item in progression_items:
+                ap_item = self.world.create_item(item)
+                with self.subTest(f"Checking if item '{item}' is allowed in location '{location.name}'"):
+                    self.assertEqual(should_allow, location.item_rule(ap_item))
