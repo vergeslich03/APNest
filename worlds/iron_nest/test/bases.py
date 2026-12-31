@@ -6,9 +6,6 @@ from ..constants import GAME_NAME
 from ..items import get_punchcard_item_names, progression_items
 from ..world import INWorld
 
-if TYPE_CHECKING:
-    from BaseClasses import Location
-
 class INTestBase(WorldTestBase):
     game = GAME_NAME
     world: INWorld
@@ -87,7 +84,7 @@ class INTestBase(WorldTestBase):
         self.assertEqual(len(cards), len(set(cards)))
 
     def check_progression_placement(self, blocked_tiers: tuple[str, ...]) -> None:
-        locations: list[Location] = self.multiworld.get_locations(self.player)
+        locations = self.multiworld.get_locations(self.player)
 
         for location in locations:
             should_allow = not location.name.endswith(blocked_tiers)
