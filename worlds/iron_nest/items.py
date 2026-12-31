@@ -27,8 +27,6 @@ progression_items: dict[str, int] = {
     "Punchcard - Scout Plane": 9140007,
     "Punchcard - Emergency Move": 9140008,
     "Punchcard - Location Report": 9140009,
-    # This is here on purpose, so it is always in the pool without getting a whole special case,
-    # which would touch too much for one item (in my opinion)
     "Punchcard - Spotter": 9140010,
 }
 

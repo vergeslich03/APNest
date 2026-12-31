@@ -25,6 +25,7 @@ MISSION_PREREQUISITES: dict[str, list[str]] = {
         "Punchcard - Scout Plane",
         "Punchcard - Emergency Move",
         "Punchcard - Location Report",
+        "Punchcard - Spotter",
     ],
     "Mission 15: White Shells": [
         "Punchcard - ATMC Shell",
@@ -47,7 +48,7 @@ def build_rules(world: "INWorld") -> None:
     world.set_completion_rule(CanReachLocation("Mission 15: White Shells"))
 
     if world.options.include_medals:
-        blocked: tuple[str, ...] | None = GATE_BLOCKED_TIERS[world.options.progression_medal_gate.current_key]
+        blocked: tuple[str, ...] = GATE_BLOCKED_TIERS[world.options.progression_medal_gate.current_key]
         for location in multiworld.get_locations(world.player):
             if location.name.endswith(blocked):
                 add_item_rule(location, lambda item: not item.advancement)
