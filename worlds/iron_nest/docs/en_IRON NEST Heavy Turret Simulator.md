@@ -23,7 +23,7 @@ You can choose one of these possibilities:
 
 ## Which items can be in another player's world?
 
-All of the Punchcards, filler items in the form of requisition points, powder charges,
+All of the punchcards, filler items in the form of requisition points, powder charges,
 spotter reports and location reports, as well as some [traps](#list-of-traps).
 
 ## What does another player's item look like in IRON NEST?
@@ -41,25 +41,25 @@ As for traps, they only trigger when in a mission starting with `Mission 03: Lib
 Outside a mission or in `Mission 01: Calibration Fire` or `Mission 02: Fire and Light`
 the traps will be (re)queued. A list of them can be found [here](#list-of-traps).
 
-I added these two exceptions because you have a predefined magazine of shells, without a way to add more.
-They are also missing a things the traps need to work.
+I added these two exceptions because you have a predefined magazine of shells without a way to add more.
+They are also missing a few things the traps need to work.
 
 ## List of mission prerequisites
 
-| Mission | Prerequisites |
-| ------------------------------| ----------------------------------------------------------------------------------------------------- |
-| Mission 03: Liberation | Punchcard - AP Shell, Punchcard - Powder Charges |
-| Mission 06: Siege of Cartagena | Punchcard - SMK Shell |
-| Mission 09: Dead Reckoning | Punchcard - TEAR Shell|
-| Mission 10: Fire on Call| Punchcard - HE Shell|
-| Mission 13: Phantom Battery| Punchcard - Scout Plane, Punchcard - Emergency Move, Punchcard - Location Report, Punchcard - Spotter |
-| Mission 15: White Shells| Punchcard - ATMC Shell|
+| Mission                        | Prerequisites                                                                                         |
+| ------------------------------ | ----------------------------------------------------------------------------------------------------- |
+| Mission 03: Liberation         | Punchcard - AP Shell, Punchcard - Powder Charges                                                      |
+| Mission 06: Siege of Cartagena | Punchcard - SMK Shell                                                                                 |
+| Mission 09: Dead Reckoning     | Punchcard - TEAR Shell                                                                                |
+| Mission 10: Fire on Call       | Punchcard - HE Shell                                                                                  |
+| Mission 13: Phantom Battery    | Punchcard - Scout Plane, Punchcard - Emergency Move, Punchcard - Location Report, Punchcard - Spotter |
+| Mission 15: White Shells       | Punchcard - ATMC Shell                                                                                |
 
 ## List of traps
 
-| Name |  Action|
-| ----------------------| ------------------------------------------------------|
-| Trap - Emergency Move | Triggers an Emergency Move |
-| Trap - Magazine Filler | Fills your magazines with STAR shells|
-| Trap - Sabotage | Disables the engine and opens a few valves |
+| Name                   | Action                                                       |
+| ---------------------- | ------------------------------------------------------------ |
+| Trap - Emergency Move  | Triggers an Emergency Move                                   |
+| Trap - Magazine Filler | Fills your magazines with STAR shells                        |
+| Trap - Sabotage        | Disables the engine and opens a few valves                   |
 | Trap - Counter-Battery | Spawns an enemy artillery and starts a Counter-Battery timer |
