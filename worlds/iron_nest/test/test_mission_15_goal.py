@@ -1,6 +1,6 @@
 from ..items import filler_items, progression_items, trap_items, utility_items
 from ..locations import all_locations
-from ..options import Goal, ProgressionMedalGate
+from ..options import Goal
 from .bases import INTestBase
 
 

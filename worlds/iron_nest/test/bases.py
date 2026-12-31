@@ -1,10 +1,9 @@
-from typing import TYPE_CHECKING
-
 from test.bases import WorldTestBase
 
 from ..constants import GAME_NAME
 from ..items import get_punchcard_item_names, progression_items
 from ..world import INWorld
+
 
 class INTestBase(WorldTestBase):
     game = GAME_NAME
