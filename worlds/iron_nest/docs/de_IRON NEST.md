@@ -1,4 +1,4 @@
-# IRON NEST: Heavy Turret Simulator
+# IRON NEST
 
 ## Wo ist die Seite für die Einstellungen?
 

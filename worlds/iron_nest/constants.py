@@ -1,1 +1,1 @@
-GAME_NAME: str = "IRON NEST: Heavy Turret Simulator"
+GAME_NAME: str = "IRON NEST"

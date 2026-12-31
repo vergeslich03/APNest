@@ -1,4 +1,4 @@
-# IRON NEST: Heavy Turret Simulator
+# IRON NEST
 
 ## Where is the options page?
 
