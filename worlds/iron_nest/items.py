@@ -120,3 +120,11 @@ def get_item_with_classification(world: "INWorld", name: str) -> INItem:
         return INItem(name, ItemClassification.trap, trap_items[name], world.player)
 
     return INItem(name, ItemClassification.filler, filler_items[name], world.player)
+
+def get_punchcard_item_names() -> list[str]:
+    punchcards: list[str] = []
+    for item in all_items:
+        if item.startswith("Punchcard - "):
+            punchcards.append(item)
+
+    return punchcards
