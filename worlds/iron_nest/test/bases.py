@@ -80,7 +80,7 @@ class INTestBase(WorldTestBase):
 
     def test_no_punchcard_dupes(self) -> None:
         cards = self.get_items_by_name(get_punchcard_item_names())
-        self.assertEqual(len(cards), len(set(cards)))
+        self.assertEqual(len(set(cards)), len(cards))
 
     def check_progression_placement(self, blocked_tiers: tuple[str, ...]) -> None:
         locations = self.multiworld.get_locations(self.player)

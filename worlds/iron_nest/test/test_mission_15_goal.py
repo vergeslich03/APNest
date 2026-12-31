@@ -12,10 +12,10 @@ class TestMission15GoalWithoutMedalsAndTraps(INTestBase):
     }
 
     def test_no_traps_in_itempool(self) -> None:
-        self.assertListEqual(self.get_items_by_name(trap_items), [])
+        self.assertListEqual([], self.get_items_by_name(trap_items))
 
     def test_no_fillers_in_itempool(self) -> None:
-        self.assertListEqual(self.get_items_by_name(filler_items), [])
+        self.assertListEqual([], self.get_items_by_name(filler_items))
 
 class TestMission15GoalWithoutMedalsAndWithTraps(INTestBase):
     options = {
@@ -25,10 +25,10 @@ class TestMission15GoalWithoutMedalsAndWithTraps(INTestBase):
     }
 
     def test_exactly_one_trap_in_itempool(self):
-        self.assertEqual(len(self.get_items_by_name(trap_items)), 1)
+        self.assertEqual(1, len(self.get_items_by_name(trap_items)))
 
     def test_no_fillers_in_itempool(self) -> None:
-        self.assertListEqual(self.get_items_by_name(filler_items), [])
+        self.assertListEqual([], self.get_items_by_name(filler_items))
 
 class TestMission15GoalWithMedalsAndWithoutTraps(INTestBase):
     options = {
@@ -38,10 +38,10 @@ class TestMission15GoalWithMedalsAndWithoutTraps(INTestBase):
     }
 
     def test_all_util_included(self):
-        self.assertEqual(len(set(self.get_items_by_name(utility_items))), len(utility_items))
+        self.assertEqual(len(utility_items), len(set(self.get_items_by_name(utility_items))))
 
     def test_no_traps_in_itempool(self) -> None:
-        self.assertListEqual(self.get_items_by_name(trap_items), [])
+        self.assertListEqual([], self.get_items_by_name(trap_items))
 
     def test_filler_in_itempool(self):
         self.assertGreater(len(self.get_items_by_name(filler_items)), 0)
@@ -55,12 +55,12 @@ class TestMission15GoalWithMedalsAndTraps(INTestBase):
     }
 
     def test_all_util_included(self):
-        self.assertEqual(len(set(self.get_items_by_name(utility_items))), len(utility_items))
+        self.assertEqual(len(utility_items), len(set(self.get_items_by_name(utility_items))))
 
     def test_correct_trap_amount_in_itempool(self):
         free_locations_after_essentials = len(all_locations) - len(progression_items) - len(utility_items)
         expected_trap_amount = round(free_locations_after_essentials * (self.options["trap_percentage"] / 100))
-        self.assertEqual(len(self.get_items_by_name(trap_items)), expected_trap_amount)
+        self.assertEqual(expected_trap_amount, len(self.get_items_by_name(trap_items)))
 
     def test_filler_in_itempool(self):
         self.assertGreater(len(self.get_items_by_name(filler_items)), 0)
