@@ -25,7 +25,7 @@ class INWebWorld(WebWorld):
     setup_de = Tutorial(
         "Multiworld Setup Guide",
         "A guide to setting up IRON NEST for MultiWorld.",
-        "German",
+        "Deutsch",
         "setup_de.md",
         "setup/de",
         ["vergeslich03"],
