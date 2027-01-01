@@ -22,9 +22,9 @@ Eine genauere Beschreibung findest du im [Archipelago-Leitfaden zum Erstellen ei
 
 ### Wo bekomme ich die Konfigurationsdatei?
 
-Auf der [Seite „Player Options“](../player-options) kannst du deine Optionen anpassen und in eine Konfigurationsdatei exportieren.
+Auf der [Seite „Player Options“](/games/IRON%20NEST/player-options) kannst du deine Optionen anpassen und in eine Konfigurationsdatei exportieren.
 
-Alternativ kannst du den `Options Creator` in deiner lokalen Archipelago-Installation verwenden, um dasselbe zu tun.
+Alternativ kannst du den **Options Creator** in deiner lokalen Archipelago-Installation verwenden, um dasselbe zu tun.
 
 ### Die Konfigurationsdatei überprüfen
 
@@ -32,11 +32,11 @@ Wenn du dir nicht sicher bist, ob deine Konfigurationsdatei für Archipelago gü
 
 ## Einer Multiworld beitreten
 
-Nachdem du oder jemand anderes [einen Server eingerichtet hat](https://archipelago.gg/tutorial/Archipelago/setup_en), musst du für die Verbindung lediglich Folgendes tun:
+Nachdem du oder jemand anderes [einen Server eingerichtet hat](https://archipelago.gg/tutorial/Archipelago/setup_en#generating-a-multiplayer-game), musst du für die Verbindung lediglich Folgendes tun:
 
 1. Starte das Spiel mit dem Mod aktiv
-2. Öffne die Seite `AP` im Hauptmenü
+2. Öffne die Seite **AP** im Hauptmenü
 3. Gib die Daten deines Servers ein.
 4. Klicke auf „Connect“.
 
-Wenn im untersten Feld anschließend „Connected“ steht, bist du startklar.
+Wenn im untersten Feld anschließend "**Connected**" steht, bist du startklar.
