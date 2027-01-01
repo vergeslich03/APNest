@@ -6,9 +6,10 @@ from Options import Choice, DefaultOnToggle, OptionGroup, PerGameCommonOptions, 
 class Goal(Choice):
     """
     Choose the goal for your run:
-    - Mission 15: Complete mission 'White Shells'
-    - All Medals: Get all Medals of a defined tier selected later (Bronze/Silver/Gold)
-    - All Endings: Get all four endings of the game
+
+    - **Mission 15:** Complete the mission "White Shells".
+    - **All Medals:** Get every medal at the tier chosen in **Medal Tier**.
+    - **All Endings:** Get all four endings of the game.
     """
     display_name = "Goal"
     option_mission_15 = 0
@@ -18,13 +19,16 @@ class Goal(Choice):
 
 class IncludeMedals(DefaultOnToggle):
     """
-    Include medals in the location pool -- required for 'All Medals' and 'All Endings' goals
+    Include medals in the location pool.
+    Required for the **All Medals** and **All Endings** goals.
     """
     display_name = "Include Medals"
 
 class MedalTier(Choice):
     """
-    Medal Tier for the 'All Medals' Goal
+    The medal tier you need to reach for the **All Medals** goal.
+    Has no effect with any other goal.
+    The ending medals from Mission 15 are excluded.
     """
     display_name = "Medal Tier"
     option_bronze = 0
@@ -34,11 +38,14 @@ class MedalTier(Choice):
 
 class ProgressionMedalGate(Choice):
     """
-    Maximum Tier behind which Progression items can be placed.
-    Needs 'Include Medals' to be on to take effect.
-    When set to 'Bronze', progression items will only be put on bronze medal locations. Always Achievable, easy.
-    When set to 'Silver', progression items may be put on silver and bronze medal locations. a bit harder.
-    When set to 'Gold', progression items may be put on all medal locations. Very hard.
+    The highest medal tier that progression items can be placed behind.
+    Only takes effect when **Include Medals** is on.
+
+    - **Bronze:** Only on Bronze medals. Always achievable, easy.
+    - **Silver:** On Bronze and Silver medals. A bit harder.
+    - **Gold:** On all medals. Very hard.
+
+    Completing a mission can always give a progression item.
     """
     display_name = "Progression Item Medal Gate"
     option_bronze = 0
@@ -49,15 +56,16 @@ class ProgressionMedalGate(Choice):
 class Traps(Toggle):
     """
     Include traps in the item pool.
-    With medals off exactly one trap is added; with medals on the free slots are filled
-    according to Trap Percentage.
+
+    - **Medals off:** Exactly one trap is added.
+    - **Medals on:** The number of traps depends on **Trap Percentage**.
     """
     display_name = "Traps"
 
 class TrapPercentage(Range):
     """
-    Share of the leftover locations that become traps rather than filler.
-    Only used when medals are included and traps are enabled.
+    Percentage of the leftover locations that become traps rather than filler.
+    Only used when both **Include Medals** and **Traps** are on.
     """
     display_name = "Trap Percentage"
     range_start = 0
@@ -66,7 +74,8 @@ class TrapPercentage(Range):
 
 class DeathLink(Toggle):
     """
-    Toggles Death-Link.
+    When you die or fail a mission, everyone else with Death-Link enabled dies too.
+    The same goes the other way around.
     """
     display_name = "Death-Link"
 
